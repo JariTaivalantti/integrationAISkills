@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Template for AI to use in the generation work: Scheduler - [what data, from who]</title>
+  <style>
+    :root {
+      --primary-color: #0052cc;
+      --text-color: #172b4d;
+      --heading-color: #091e42;
+      --bg-color: #ffffff;
+      --bg-subtle: #f4f5f7;
+      --border-color: #dfe1e6;
+      --code-bg: #f4f5f7;
+      --link-color: #0052cc;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+      line-height: 1.6;
+      color: var(--text-color);
+      background-color: #fafbfc;
+      margin: 0;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--bg-color);
+      padding: 48px;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(9, 30, 66, 0.12), 0 0 1px rgba(9, 30, 66, 0.3);
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: var(--heading-color);
+      border-bottom: 2px solid var(--border-color);
+      padding-bottom: 12px;
+      margin-top: 0;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      color: var(--heading-color);
+      margin-top: 36px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 6px;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      color: var(--heading-color);
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+
+    p, ul, ol {
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+
+    ul {
+      padding-left: 24px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .toc {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 16px 24px;
+      margin-bottom: 32px;
+    }
+
+    .toc h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #5e6c84;
+    }
+
+    .toc ul {
+      margin-bottom: 0;
+    }
+
+    .toc a {
+      color: var(--link-color);
+      text-decoration: none;
+    }
+
+    .toc a:hover {
+      text-decoration: underline;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 0.95rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border-color);
+      padding: 10px 14px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background-color: var(--bg-subtle);
+      font-weight: 600;
+      color: var(--heading-color);
+    }
+
+    pre, code {
+      font-family: 'SFMono-Medium', 'SF Mono', 'Segoe UI Mono', 'Roboto Mono', 'Courier New', monospace;
+      font-size: 0.875rem;
+    }
+
+    pre {
+      background-color: var(--code-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      padding: 12px 16px;
+      overflow-x: auto;
+      margin: 10px 0 16px;
+    }
+
+    p > code, li > code, td > code {
+      background-color: var(--code-bg);
+      padding: 2px 5px;
+      border-radius: 3px;
+      border: 1px solid #ebecf0;
+    }
+
+    a {
+      color: var(--link-color);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Template for AI to use in the generation work: Scheduler - [what data, from who]</h1>
+
+    <div class="toc">
+      <h3>Table of Contents</h3>
+      <ul>
+        <li><a href="#description">Description</a>
+          <ul>
+            <li><a href="#scheduler-settings">Scheduler (strategy type -cron)</a></li>
+          </ul>
+        </li>
+        <li><a href="#headers">Headers</a>
+          <ul>
+            <li><a href="#response">Response</a></li>
+          </ul>
+        </li>
+        <li><a href="#process-diagram">Process diagram</a></li>
+        <li><a href="#process-steps">Process steps</a></li>
+        <li><a href="#exception-handling">Exception Handling</a></li>
+        <li><a href="#mappings-messages">Mappings &amp; Messages</a></li>
+        <li><a href="#logging">Logging</a></li>
+      </ul>
+    </div>
+
+    <section id="description">
+      <h2>Description</h2>
+      <ul>
+        <li>This API is used to read scheduled files/messages from [3rd party name]</li>
+      </ul>
+      <p>Request</p>
+
+      <h3 id="scheduler-settings">Scheduler (strategy type -cron)</h3>
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 25%;">Parameter</th>
+            <th style="width: 45%;">Value</th>
+            <th style="width: 30%;">Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Expression</strong></td>
+            <td><code>[Cron expression] eq. 0 0 21 ? * MON-FRI *</code></td>
+            <td>[when scheduler runs]</td>
+          </tr>
+          <tr>
+            <td><strong>Timezone</strong></td>
+            <td><code>Europe/Helsinki</code></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td><strong>Watermark settings</strong></td>
+            <td></td>
+            <td>what interval to check for double files?</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="headers">
+      <h2>Headers</h2>
+      <p>-NA-</p>
+
+      <h3 id="response">Response</h3>
+      <p>NONE</p>
+    </section>
+
+    <section id="process-diagram">
+      <h2>Process diagram</h2>
+      <p>Diagram to portray the directive flow of processing. To be updated after development if needed.</p>
+    </section>
+
+    <section id="process-steps">
+      <h2>Process steps</h2>
+      <p>These steps define the detailed steps (instructions) required to develop the application functionality and to document it for future needs.</p>
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 30%;">Step</th>
+            <th>Details</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Triggered when scheduler is set</strong></td>
+            <td>
+              <ul>
+                <li>see <strong>Scheduler</strong></li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>payload reading and transform</strong></td>
+            <td>
+              <ul>
+                <li>Transform..</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Read messages or files</strong></td>
+            <td>
+              <ul>
+                <li>Handle files or messages…</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Authentication and headers</strong></td>
+            <td>
+              <ul>
+                <li>construct headers and authentication, add to properties for possible calls</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Request if needed</strong></td>
+            <td>Send the request message [3rd party]</td>
+          </tr>
+          <tr>
+            <td><strong>Response from call</strong></td>
+            <td>
+              <ul>
+                <li>See Message : Response from ..[3rd party]</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Transform response</strong></td>
+            <td>
+              <ul>
+                <li>transform if needed</li>
+              </ul>
+              <pre><code>*datawave example code</code></pre>
+              <ul>
+                <li>resulting payload being *see Message : Transformed Response to caller</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Return response to the caller</strong></td>
+            <td>No response just end the scheduler</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="exception-handling">
+      <h2>Exception Handling</h2>
+      <p>This section includes possible special handling of exceptions.<br>
+      If <em>error-handler-library</em> is used as is, no need to specify anything else.<br>
+      <em>common errors are in</em> <a href="https://ffliit.atlassian.net/wiki/spaces/INT/pages/140509257" target="_blank" rel="noopener noreferrer">Common Errors Page</a></p>
+
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 30%;">Error</th>
+            <th>Procedure</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Any error</strong></td>
+            <td>Errors propagated to the caller and logged in the <em>error-handler-library</em></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td>
+              Log error including the attributes and the following message:
+              <pre><code></code></pre>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="mappings-messages">
+      <h2>Mappings &amp; Messages</h2>
+      <p><strong>Sample Messages</strong></p>
+
+      <p>Messages or files read in by the scheduling<br>
+      <strong>Message : initial payload</strong></p>
+      <pre><code class="language-json">{
+
+}</code></pre>
+
+      <p>Request to …<br>
+      <strong>Message : payload to..</strong></p>
+      <pre><code class="language-json">{
+
+}</code></pre>
+
+      <p>Response from calls<br>
+      <strong>Message : Response from ...</strong></p>
+      <pre><code class="language-json">{
+
+}</code></pre>
+
+      <p>Final response<br>
+      <strong>Message : Transformed Response to caller</strong></p>
+      <pre><code>No response scheduler just ends</code></pre>
+    </section>
+
+    <section id="logging">
+      <h2>Logging</h2>
+      <p>This section includes possible special logging requirements and details. If normal approach is used, no need to define more details.</p>
+      <p><strong>Normal logging approach</strong></p>
+      <ul>
+        <li>Log input parameters</li>
+        <li>Do not log payloads in successfully executed flows</li>
+        <li>Do not log payload multiple times in any situation</li>
+        <li>Log “business keys” if such exist in order to enable log searching by meaningful information
+          <ul>
+            <li>Business keys can be for instance order id, customer id, policy number or other such identifiers</li>
+          </ul>
+        </li>
+        <li>Make sure no sensitive information is logged</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
