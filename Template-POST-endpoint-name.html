@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Template for AI to use in the generation work - POST /endpoint-name</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #172b4d; max-width: 960px; margin: 0 auto; padding: 2rem; background: #fff; }
+  h1 { font-size: 1.9rem; border-bottom: 2px solid #dfe1e6; padding-bottom: .4rem; }
+  h2 { font-size: 1.45rem; margin-top: 2.2rem; border-bottom: 1px solid #ebecf0; padding-bottom: .3rem; }
+  h3 { font-size: 1.15rem; margin-top: 1.5rem; }
+  a { color: #0052cc; }
+  nav.toc { background: #f4f5f7; border-left: 4px solid #0052cc; padding: .8rem 1.2rem; margin-bottom: 2rem; }
+  nav.toc ul { margin: .3rem 0; padding-left: 1.2rem; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+  th, td { border: 1px solid #dfe1e6; padding: .6rem .8rem; vertical-align: top; text-align: left; }
+  th { background: #f4f5f7; }
+  td:first-child { font-weight: 600; width: 28%; }
+  pre { background: #f4f5f7; border: 1px solid #dfe1e6; border-radius: 4px; padding: .8rem; overflow-x: auto; min-height: 1.5em; }
+  code { font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; font-size: .9em; }
+  .label { font-weight: 600; margin-bottom: .3rem; }
+  .muted { color: #5e6c84; font-style: italic; }
+</style>
+</head>
+<body>
+
+<h1>Template for AI to use in the generation work - POST /endpoint-name</h1>
+
+<nav class="toc">
+  <strong>Table of Contents</strong>
+  <ul>
+    <li><a href="#description">Description</a>
+      <ul>
+        <li><a href="#request">Request</a></li>
+        <li><a href="#response">Response</a></li>
+      </ul>
+    </li>
+    <li><a href="#process-diagram">Process diagram</a></li>
+    <li><a href="#process-steps">Process steps</a></li>
+    <li><a href="#exception-handling">Exception Handling</a></li>
+    <li><a href="#mappings-messages">Mappings &amp; Messages</a></li>
+    <li><a href="#logging">Logging</a></li>
+  </ul>
+</nav>
+
+<h2 id="description">Description</h2>
+<ul>
+  <li>This API is used to.. [3rd party name]</li>
+</ul>
+
+<h3 id="request">Request</h3>
+<p class="label">Message: Request to endpoint</p>
+<pre><code class="language-json"></code></pre>
+
+<h3 id="response">Response</h3>
+<p class="label">Message: Response to caller</p>
+<pre><code class="language-json"></code></pre>
+
+<h2 id="process-diagram">Process diagram</h2>
+<p>Diagram to portray the directive flow of processing. To be updated after development if needed.</p>
+
+<h2 id="process-steps">Process steps</h2>
+<p>These steps define the detailed steps (instructions) required to develop the application functionality and to document it for future needs.</p>
+<table>
+  <thead>
+    <tr><th>Step</th><th>Details</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Triggered when API is called</td>
+      <td>API [name] endpoint [endpoint name] is called with payload
+        <ul><li>See Message: Request to endpoint</li></ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Payload reading and transform</td>
+      <td><ul><li>Transform..</li></ul></td>
+    </tr>
+    <tr>
+      <td>Authentication and headers</td>
+      <td><ul><li>Construct headers and authentication, add to properties</li></ul></td>
+    </tr>
+    <tr>
+      <td>Request to [3rd party name]</td>
+      <td>Send the request message <em>*See Message: transformed payload to [3rd party name]</em> to [3rd party name]. URL is [3rd party URL]</td>
+    </tr>
+    <tr>
+      <td>Response from [3rd party name]</td>
+      <td><ul><li>See Message: Response from [3rd party name]</li></ul></td>
+    </tr>
+    <tr>
+      <td>Transform response</td>
+      <td>
+        <ul><li>Transform if needed</li></ul>
+        <pre><code>*dataweave example code</code></pre>
+        <ul><li>Resulting payload being <em>*see Message: Transformed Response to caller</em></li></ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Return response to the caller</td>
+      <td>Return response to the caller, if response is successful.<br>
+        <em>*See Message: Response to caller</em><br>
+        Status Code: <code>200</code>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="exception-handling">Exception Handling</h2>
+<p>This section includes possible special handling of exceptions.</p>
+<p>If <em>error-handler-library</em> is used as is, no need to specify anything else.</p>
+<p><em>Common errors are in</em></p>
+<table>
+  <thead>
+    <tr><th>Error</th><th>Procedure</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Any error</td>
+      <td>Errors propagated to the caller and logged in the <em>error-handler-library</em></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Log error including the attributes and the following message:
+        <pre><code></code></pre>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="mappings-messages">Mappings &amp; Messages</h2>
+<p><strong>Sample Messages</strong></p>
+
+<h3>Transformed payload</h3>
+<p class="label">Message: transformed payload to [3rd party name]</p>
+<pre><code class="language-json">{
+
+}</code></pre>
+
+<h3>Response from [3rd party name]</h3>
+<p class="label">Message: Response from [3rd party name]</p>
+<pre><code class="language-json">{
+
+}</code></pre>
+
+<h3>Final response</h3>
+<p class="label">Message: Transformed Response to caller</p>
+<pre><code class="language-json">{
+
+}</code></pre>
+
+<h2 id="logging">Logging</h2>
+<p>This section includes possible special logging requirements and details. If normal approach is used, no need to define more details.</p>
+<p><strong>Normal logging approach</strong></p>
+<ul>
+  <li>Log input parameters</li>
+  <li>Do not log payloads in successfully executed flows</li>
+  <li>Do not log payload multiple times in any situation</li>
+  <li>Log “business keys” if such exist in order to enable log searching by meaningful information
+    <ul>
+      <li>Business keys can be for instance order id, customer id, policy number or other such identifiers</li>
+    </ul>
+  </li>
+  <li>Make sure no sensitive information is logged</li>
+</ul>
+
+</body>
+</html>

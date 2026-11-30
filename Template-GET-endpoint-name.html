@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Template for AI to use in the generation work: GET endpoint name</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #172b4d;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h1 {
+      font-size: 2rem;
+      border-bottom: 2px solid #ebecf0;
+      padding-bottom: 8px;
+    }
+    h2 {
+      font-size: 1.4rem;
+      margin-top: 32px;
+      border-bottom: 1px solid #ebecf0;
+      padding-bottom: 6px;
+    }
+    h3 {
+      font-size: 1.15rem;
+      margin-top: 20px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 16px 0;
+    }
+    th, td {
+      border: 1px solid #dfe1e6;
+      padding: 8px 12px;
+      text-align: left;
+    }
+    th {
+      background-color: #f4f5f7;
+      font-weight: 600;
+    }
+    pre, code {
+      background-color: #f4f5f7;
+      border-radius: 3px;
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+    }
+    pre {
+      padding: 12px;
+      overflow-x: auto;
+    }
+    code {
+      padding: 2px 4px;
+    }
+    pre code {
+      padding: 0;
+    }
+    ul {
+      padding-left: 24px;
+    }
+    li {
+      margin-bottom: 4px;
+    }
+    nav.toc {
+      background-color: #fafbfc;
+      border: 1px solid #ebecf0;
+      border-radius: 4px;
+      padding: 16px;
+      margin: 20px 0;
+    }
+    nav.toc ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    a {
+      color: #0052cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Template for AI to use in the generation work: GET endpoint name</h1>
+
+  <nav class="toc">
+    <strong>Table of Contents</strong>
+    <ul>
+      <li><a href="#description">Description</a></li>
+      <li><a href="#parameters">Parameters</a></li>
+      <li>
+        <a href="#body">Body</a>
+        <ul>
+          <li><a href="#body-request">Request</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#headers">Headers</a>
+        <ul>
+          <li><a href="#headers-response">Response</a></li>
+        </ul>
+      </li>
+      <li><a href="#process-diagram">Process diagram</a></li>
+      <li><a href="#process-steps">Process steps</a></li>
+      <li><a href="#exception-handling">Exception Handling</a></li>
+      <li><a href="#mappings-messages">Mappings &amp; Messages</a></li>
+      <li><a href="#logging">Logging</a></li>
+    </ul>
+  </nav>
+
+  <section id="description">
+    <h2>Description</h2>
+    <ul>
+      <li>This API is used to.. [3rd party name]</li>
+    </ul>
+  </section>
+
+  <section id="parameters">
+    <h2>Parameters</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Sample</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>{xxx ID}</code></td>
+          <td>URI parameters</td>
+          <td>id</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td><code>constantparams1</code></td>
+          <td>query parameter</td>
+          <td>constant parameter</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td><code>constantparams2</code></td>
+          <td>query parameter</td>
+          <td>constant parameter</td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="body">
+    <h2>Body</h2>
+    <h3 id="body-request">Request</h3>
+    <p>-NA- get uses params</p>
+  </section>
+
+  <section id="headers">
+    <h2>Headers</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Key</th>
+          <th>Value</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>Accept</code></td>
+          <td><code>application/json</code></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td><code>Content-type</code></td>
+          <td><code>application/json; charset=utf-8</code></td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 id="headers-response">Response</h3>
+    <p>Message: Response to caller</p>
+    <pre><code class="language-json"></code></pre>
+  </section>
+
+  <section id="process-diagram">
+    <h2>Process diagram</h2>
+    <p>Diagram to portray the directive flow of processing. To be updated after development if needed.</p>
+  </section>
+
+  <section id="process-steps">
+    <h2>Process steps</h2>
+    <p>These steps define the detailed steps (instructions) required to develop the application functionality and to document it for future needs.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Step</th>
+          <th>Details</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Triggered when API is called</td>
+          <td>API is called with query id parameters that will go into the query pa/.</td>
+        </tr>
+        <tr>
+          <td>Query params/payload creation</td>
+          <td>Transform..</td>
+        </tr>
+        <tr>
+          <td>Request to 3rd party</td>
+          <td>Send the request message to [3rd party name] ULR is https://…</td>
+        </tr>
+        <tr>
+          <td>Response</td>
+          <td>Response from [3rd party name] is <em>see Message : Response from 3rd party</em></td>
+        </tr>
+        <tr>
+          <td>Transform</td>
+          <td>
+            <ul>
+              <li>we transform the response payload</li>
+            </ul>
+            <pre><code>*datawave example code of transformation</code></pre>
+            <ul>
+              <li>resulting payload is <em>see Message : Transformed Response to caller</em></li>
+            </ul>
+          </td>
+        </tr>
+        <tr>
+          <td>Return response to the caller</td>
+          <td>Return response to the caller <em>see Message: Response to caller</em>, if response is successful. Status Code: 200</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="exception-handling">
+    <h2>Exception Handling</h2>
+    <p>This section includes possible special handling of exceptions.<br>
+    If <em>error-handler-library</em> is used as is, no need to specify anything else.<br>
+    <em>common errors are in</em> <a href="https://ffliit.atlassian.net/wiki/spaces/INT/pages/140509257">Common Errors</a></p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Error</th>
+          <th>Procedure</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Any error</td>
+          <td>Errors propagated to the caller and logged in the <em>error-handler-library</em></td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>
+            Log error including the attributes and the following message:
+            <pre><code></code></pre>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="mappings-messages">
+    <h2>Mappings &amp; Messages</h2>
+    <p><strong>Sample Messages</strong></p>
+
+    <p>Message : Response from [3rd party name]</p>
+    <pre><code class="language-json">{
+
+}</code></pre>
+
+    <p>Message : Transformed Response to caller</p>
+    <pre><code class="language-json">{
+
+}</code></pre>
+  </section>
+
+  <section id="logging">
+    <h2>Logging</h2>
+    <p>This section includes possible special logging requirements and details. If normal approach is used, no need to define more details.</p>
+    <p><strong>Normal logging approach</strong></p>
+    <ul>
+      <li>Log input parameters</li>
+      <li>Do not log payloads in successfully executed flows</li>
+      <li>Do not log payload multiple times in any situation</li>
+      <li>Log “business keys” if such exist in order to enable log searching by meaningful information
+        <ul>
+          <li>Business keys can be for instance order id, customer id, policy number or other such identifiers</li>
+        </ul>
+      </li>
+      <li>Make sure no sensitive information is logged</li>
+    </ul>
+  </section>
+
+</body>
+</html>
